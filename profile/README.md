@@ -1,11 +1,8 @@
 <p align="center">
-  <a href="https://www.briefsenden.com">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="./logo-dark.png">
-      <img src="./logo-light.png" alt="briefsenden.com" width="300">
-    </picture>
-  </a>
+  <a href="https://www.briefsenden.com"><img src="./logo.svg" alt="briefsenden.com Logo" width="96"></a>
 </p>
+
+<h1 align="center">briefsenden.com</h1>
 
 <p align="center">
   <b>Briefe online versenden.</b> PDF hochladen, wir drucken, kuvertieren und versenden über die Deutsche Post.
